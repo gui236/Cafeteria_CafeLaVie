@@ -1,0 +1,186 @@
+*{
+    font-family: 'Century Gothic', CenturyGothic, AppleGothic, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    display: flex;
+    background-color: #6f4e37;
+    padding: 12px;
+}
+
+.texto-cima {
+    justify-content: center;
+    text-align: center;
+    margin-left: 713px;
+    margin-top: 25px;
+    padding-right: 610px;
+}
+
+.texto-cima a {
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.texto-cima a:hover {
+    color: goldenrod
+}
+
+.icone img {
+    margin-left: 24px;
+    width: 70px;
+    height: auto;
+}
+
+.imglink {
+    transition: transform 0.5s ease;
+}
+
+.imglink:hover {
+    transform: scale(1.2);
+}
+
+.cadastro {
+    width: 150px;
+    height: 32px;
+    border: 2px solid goldenrod;
+    border-radius: 30px;
+    background-color: goldenrod;
+    margin-top: 15px;
+    text-align: center;
+    padding-top: 5px;
+}
+
+.cadastro a {
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+
+.titulo {
+    font-family: 'Brush Script MT', 'Brush Script Std', cursive;
+    font-size: 50px;
+    margin-top: 50px;
+    text-align: center;
+    justify-content: center;
+    padding-bottom: 30px;
+}
+
+.cafe {
+    justify-content: left;
+    font-size: 18px;
+    margin-left: 400px;
+    margin-right: 400px;
+    color: #6f4e37;
+}
+
+.titulo-cafe {
+    font-size: 30px;
+    font-weight: bold;
+    color: black;
+    text-decoration: underline #6f4e37;
+}
+
+hr {
+    border: 0px solid #6f4e37;
+    width: 100%;
+    height: 1px;
+    color: #6f4e37;
+    background-color: #6f4e37;
+    margin-top: 12px;
+    margin-bottom: 12px;
+}
+
+.bebidas {
+    margin-top: 45px;
+    justify-content: left;
+    font-size: 18px;
+    margin-left: 400px;
+    margin-right: 400px;
+    color: #6f4e37;
+}
+
+.titulo-bebidas {
+    font-size: 30px;
+    font-weight: bold;
+    color: black;
+    text-decoration: underline #6f4e37;
+    text-align: left;
+}
+
+.salgados {
+    margin-top: 45px;
+    justify-content: left;
+    font-size: 18px;
+    margin-left: 400px;
+    margin-right: 400px;
+    color: #6f4e37;
+}
+
+.titulo-salgados {
+    font-size: 30px;
+    font-weight: bold;
+    color: black;
+    text-decoration: underline #6f4e37;
+    text-align: left;
+}
+
+.sobremesas {
+    margin-top: 45px;
+    justify-content: left;
+    font-size: 18px;
+    margin-left: 400px;
+    margin-right: 400px;
+    color: #6f4e37;
+    padding-bottom: 30px;
+}
+
+.titulo-sobremesas {
+    font-size: 30px;
+    font-weight: bold;
+    color: black;
+    text-decoration: underline #6f4e37;
+    text-align: left;
+}
+
+footer{
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    background-color: #6f4e37;
+    padding: 25px;
+    font-weight: bold;
+    font-size: 20px;
+    color: aliceblue;
+}
+
+.wpp{
+    width: 180px;
+    height: 40px;
+    border: 2px solid white;
+    background-color: green;
+    border-radius: 30px;
+    display: flex;
+}
+
+.wpp a img{
+    width: 35px;
+    height: auto;
+    margin-left: 8px;
+}
+
+.wpp a{
+    display: flex;
+    margin-top: 6px;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+}
+
+.texto_baixo{
+    margin-top: 10px;
+}
